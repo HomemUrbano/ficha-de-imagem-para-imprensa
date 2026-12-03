@@ -1,0 +1,3 @@
+id,arquivo,versao,status,legenda,credito,texto_alternativo,uso_autorizado,observacao
+foto-001,oficina-mapas-v2.jpg,2,atual,"Oficina fictícia sobre leitura de mapas, em 12 de novembro de 2026.",Equipe da Oficina (crédito fictício),"Uma pessoa indica com o dedo um trajeto marcado em um mapa sobre a mesa.","Exemplo: cobertura editorial desta atividade, com crédito.",Substitui a versão 1 por ajuste de legenda.
+foto-001,oficina-mapas-v1.jpg,1,substituida,Legenda anterior (exemplo),Equipe da Oficina (crédito fictício),"Uma pessoa indica com o dedo um trajeto marcado em um mapa sobre a mesa.","Exemplo: retirar esta versão do kit público.",Histórico interno. Usar a versão 2.
